@@ -1,0 +1,29 @@
+.container{
+    border:1px solid grey;
+    align-items: center;
+    width: 100%;
+    max-width: 430px;
+    margin:auto;
+    text-align: center;
+    padding-top:20px;
+    padding-bottom: 20px;
+    border-radius: 5%;
+    background-color: rgb(208, 239, 229);
+    box-shadow:2px 2px grey ;
+}
+ol{
+    list-style-type: none;
+    text-align: left;
+
+}
+li:hover{
+    background-color: teal;
+    color:white;
+    font-size: 25px;
+    cursor: pointer;
+    width: 70%;
+}
+input,button{
+    border-radius: 10%;
+    padding: 10px 20px;
+}
